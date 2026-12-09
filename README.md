@@ -540,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/nidhishkk/leetcode/tree/master/0226-invert-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nidhishkk/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
@@ -548,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Tree
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/nidhishkk/leetcode/tree/master/0226-invert-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nidhishkk/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 ## Queue
 |  |
@@ -561,9 +563,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/nidhishkk/leetcode/tree/master/0226-invert-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/nidhishkk/leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0226-invert-binary-tree](https://github.com/nidhishkk/leetcode/tree/master/0226-invert-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/nidhishkk/leetcode/tree/master/1267-count-servers-that-communicate) |
 <!---LeetCode Topics End-->

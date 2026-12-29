@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/nidhishkk/leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/nidhishkk/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/nidhishkk/leetcode/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/nidhishkk/leetcode/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/nidhishkk/leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/nidhishkk/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/nidhishkk/leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/nidhishkk/leetcode/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/nidhishkk/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/nidhishkk/leetcode/tree/master/0054-spiral-matrix) |
+| [0079-word-search](https://github.com/nidhishkk/leetcode/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/nidhishkk/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0498-diagonal-traverse](https://github.com/nidhishkk/leetcode/tree/master/0498-diagonal-traverse) |
 | [0867-transpose-matrix](https://github.com/nidhishkk/leetcode/tree/master/0867-transpose-matrix) |
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nidhishkk/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/nidhishkk/leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/nidhishkk/leetcode/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/nidhishkk/leetcode/tree/master/0079-word-search) |
 | [0125-valid-palindrome](https://github.com/nidhishkk/leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/nidhishkk/leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/nidhishkk/leetcode/tree/master/0344-reverse-string) |
@@ -523,6 +526,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/nidhishkk/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/nidhishkk/leetcode/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/nidhishkk/leetcode/tree/master/0037-sudoku-solver) |
+| [0079-word-search](https://github.com/nidhishkk/leetcode/tree/master/0079-word-search) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -573,6 +577,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/nidhishkk/leetcode/tree/master/0079-word-search) |
 | [0226-invert-binary-tree](https://github.com/nidhishkk/leetcode/tree/master/0226-invert-binary-tree) |
 | [1267-count-servers-that-communicate](https://github.com/nidhishkk/leetcode/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
